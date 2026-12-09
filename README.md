@@ -42,8 +42,8 @@ Pilih salah satu cara berikut:
 
 - **Opsi A (via Git — Direkomendasikan):**
   ```bash
-  git clone <URL-REPOSITORY-GITHUB>
-  cd <nama-folder-repo>
+  git clone https://github.com/Order999/validasi-sampel-kuta-utara.git
+  cd validasi-sampel-kuta-utara
   ```
 - **Opsi B (Tanpa Git / Download ZIP):**
   1. Buka halaman repository GitHub di browser.
