@@ -8,7 +8,7 @@ sampel Random Forest Kecamatan Kuta Utara (2018 & 2026):
      Prev / Next (mendukung verifikasi ulang titik yang sudah Valid).
   2. Warna marker: Hijau (#00E676) = Sudah Valid, Oranye (#FF5722) = Belum
      Divalidasi, Cincin Kuning = Titik Sedang Diperiksa.
-  3. Mengoreksi label kelas yang salah dengan 1 klik (1..5) atau menghapus
+  3. Mengoreksi label kelas yang salah dengan 1 klik (1..4) atau menghapus
      titik bermasalah agar tidak ikut melatih Random Forest.
   4. Menambahkan titik sampel baru langsung dengan klik pada peta Kuta Utara
      (otomatis cek batas wilayah dan hitung row, col, block_id grid master).

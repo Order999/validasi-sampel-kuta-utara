@@ -16,15 +16,14 @@ Berdasarkan pembacaan langsung terhadap file GeoJSON (`data/training/kuta_utara_
 | **2026** | **280** | **251** | **29** | **0** | 280 Otomatis + 0 Manual | **Selesai (100%)** |
 | **Total Gabungan** | **566** | **516** | **50** | **0** | 561 Otomatis + 5 Manual | **Selesai (100%)** |
 
-### Rincian Sampel Valid per Kelas (5 Kelas Tutupan Lahan)
+### Rincian Sampel Valid per Kelas (4 Kelas Tutupan Lahan)
 
 | Kode & Nama Kelas | Jumlah Valid 2018 | Jumlah Valid 2026 |
 |---|:---:|:---:|
 | `1. Sawah` | **97** | **69** |
 | `2. Hutan / Kebun` | **44** | **38** |
-| `3. Lahan Terbangun / Vila` | **76** | **102** |
-| `4. Tanah Terbuka / Konstruksi` | **25** | **3** |
-| `5. Semak / Rumput / Lahan Kering` | **23** | **39** |
+| `3. Lahan Terbangun` | **76** | **102** |
+| `4. Lahan Terbuka & Semak` | **48** | **42** |
 | **Total Sampel Valid** | **265** | **251** |
 
 ---
@@ -89,7 +88,7 @@ Jika browser tidak terbuka otomatis, buka browser lalu salin alamat `http://loca
    - Secara default opsi **"Lewati titik yang sudah Valid saat Next"** dimatikan (`False`), sehingga Anda dapat menelusuri ulang seluruh titik aktif satu per satu.
    - **Cincin Kuning (`🟡`)** menandai titik yang sedang diperiksa; **Hijau (`🟢`)** = Valid, **Oranye (`🟠`)** = Belum dicek.
 3. **Jika Menemukan Titik yang Kurang Tepat:**
-   - Klik tombol kelas yang benar (`1. Sawah`, `2. Hutan / Kebun`, `3. Lahan Terbangun / Vila`, `4. Tanah Terbuka / Konstruksi`, atau `5. Semak / Rumput / Lahan Kering`), atau
+   - Klik tombol kelas yang benar (`1. Sawah`, `2. Hutan / Kebun`, `3. Lahan Terbangun`, atau `4. Lahan Terbuka & Semak`), atau
    - Klik **`🗑️ Hapus Titik Ini & Next ➡️`** untuk membuang titik tersebut.
    - Setiap perubahan langsung tersimpan otomatis ke file GeoJSON.
 4. **Mengganti Basemap Bebas Awan (khusus 2018):**

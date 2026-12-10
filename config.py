@@ -20,14 +20,13 @@ KU_SAMPLES_2018 = TRAINING_DIR / "kuta_utara_samples_2018.geojson"
 KU_SAMPLES_2026 = TRAINING_DIR / "kuta_utara_samples_2026.geojson"
 
 # ============================================================================
-# KELAS TUTUPAN LAHAN KUTA UTARA (5 KELAS, TANPA BADAN AIR)
+# KELAS TUTUPAN LAHAN KUTA UTARA (4 KELAS, TANPA BADAN AIR)
 # ============================================================================
 KU_LULC_CLASSES = {
     1: "Sawah",
     2: "Hutan / Kebun",
-    3: "Lahan Terbangun / Vila",
-    4: "Tanah Terbuka / Konstruksi",
-    5: "Semak / Rumput / Lahan Kering",
+    3: "Lahan Terbangun",
+    4: "Lahan Terbuka & Semak",
 }
 
 # ============================================================================
